@@ -1,0 +1,18 @@
+{
+  "name": "vba-backend-sincro",
+  "version": "2.0.0",
+  "description": "Backend request-response Nucleo-Satelite con medicion de latencia",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "keywords": ["vba", "excel", "render", "sincronizacion", "latencia"],
+  "author": "",
+  "license": "MIT"
+}
